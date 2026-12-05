@@ -1,0 +1,29 @@
+.order-history {
+  padding: 40px 6%;
+  min-height: 70vh;
+  background: #f8f8f8;
+}
+
+.order-history h1 {
+  color: #e31837;
+  margin-bottom: 25px;
+}
+
+.history-card {
+  background: white;
+  padding: 20px;
+  margin-bottom: 18px;
+  border-radius: 10px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+}
+
+.history-card h3 {
+  color: #e31837;
+  margin-bottom: 12px;
+}
+
+.history-card p {
+  margin: 8px 0;
+  color: #444;
+  font-size: 15px;
+}

@@ -1,0 +1,63 @@
+
+.success-page {
+  min-height: 70vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 30px;
+}
+
+.success-card {
+  width: 100%;
+  max-width: 550px;
+  padding: 40px 25px;
+  text-align: center;
+  background: white;
+  border-radius: 15px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+}
+
+.success-icon {
+  width: 75px;
+  height: 75px;
+  margin: 0 auto 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: #28a745;
+  color: white;
+  font-size: 45px;
+}
+
+.success-card h1 {
+  color: #28a745;
+  margin-bottom: 15px;
+}
+
+.success-card p {
+  color: #555;
+  line-height: 1.6;
+}
+
+.success-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-top: 25px;
+  flex-wrap: wrap;
+}
+
+.home-btn,
+.menu-btn {
+  padding: 12px 20px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: bold;
+  color: white;
+  background: #e31837;
+}
+
+.menu-btn {
+  background: #333;
+}
